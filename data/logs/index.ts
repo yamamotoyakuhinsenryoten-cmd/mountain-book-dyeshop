@@ -117,6 +117,8 @@ import { baisen019 } from "./work/baisen-019";
 
 import { baisen020 } from "./work/baisen-020";
 
+import { baisen021 } from "./work/baisen-021";
+
 import { Log } from "./types";
 
 export const logs: Log[] = [
@@ -217,4 +219,5 @@ export const logs: Log[] = [
   veloce001,
   baisen019,
   baisen020,
+  baisen021,
 ];
