@@ -123,6 +123,8 @@ import { stbchristmasblend001 } from "./experience/stb-christmas-blend-001";
 
 import { waad001 } from "./experience/waad-001";
 
+import { seven003 } from "./experience/seven-003";
+
 import { Log } from "./types";
 
 export const logs: Log[] = [
@@ -226,4 +228,5 @@ export const logs: Log[] = [
   baisen021,
   stbchristmasblend001,
   waad001,
+  seven003,
 ];
