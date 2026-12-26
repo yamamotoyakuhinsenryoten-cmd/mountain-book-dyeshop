@@ -135,6 +135,8 @@ import { baisen022 } from "./work/baisen-022";
 
 import { baisen023 } from "./work/baisen-023";
 
+import { kenyakariainiinemame001 } from "./experience/kenya-kariaini-inemame-001";
+
 import { Log } from "./types";
 
 export const logs: Log[] = [
@@ -244,4 +246,5 @@ export const logs: Log[] = [
   aungcoffee002,
   baisen022,
   baisen023,
+  kenyakariainiinemame001,
 ];
