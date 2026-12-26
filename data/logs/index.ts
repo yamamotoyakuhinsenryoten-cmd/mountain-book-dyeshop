@@ -131,6 +131,8 @@ import { allseasonscoffee003 } from "./experience/all-seasons-coffee-003";
 
 import { aungcoffee002 } from "./experience/aungcoffee-002";
 
+import { baisen022 } from "./work/baisen-022";
+
 import { Log } from "./types";
 
 export const logs: Log[] = [
@@ -238,4 +240,5 @@ export const logs: Log[] = [
   okblend001,
   allseasonscoffee003,
   aungcoffee002,
+  baisen022,
 ];
