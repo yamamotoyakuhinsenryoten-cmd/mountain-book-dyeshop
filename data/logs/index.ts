@@ -141,6 +141,8 @@ import { julianpeakinemame001 } from "./experience/julian-peak-inemame-001";
 
 import { reusablebag001 } from "./work/reusable-bag-001";
 
+import { baisen024 } from "./work/baisen-024";
+
 import { Log } from "./types";
 
 export const logs: Log[] = [
@@ -253,4 +255,5 @@ export const logs: Log[] = [
   kenyakariainiinemame001,
   julianpeakinemame001,
   reusablebag001,
+  baisen024,
 ];
