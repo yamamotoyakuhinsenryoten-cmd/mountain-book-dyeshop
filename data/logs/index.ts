@@ -143,6 +143,8 @@ import { reusablebag001 } from "./work/reusable-bag-001";
 
 import { baisen024 } from "./work/baisen-024";
 
+import { coffeezome004 } from "./work/coffeezome-004";
+
 import { Log } from "./types";
 
 export const logs: Log[] = [
@@ -256,4 +258,5 @@ export const logs: Log[] = [
   julianpeakinemame001,
   reusablebag001,
   baisen024,
+  coffeezome004,
 ];
