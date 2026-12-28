@@ -133,6 +133,8 @@ import { aungcoffee002 } from "./experience/aungcoffee-002";
 
 import { stbchristmasblend002 } from "./experience/stb-christmas-blend-002";
 
+import { coffeebeans001 } from "./experience/coffee-beans-001";
+
 import { Log } from "./types";
 
 export const logs: Log[] = [
@@ -241,4 +243,5 @@ export const logs: Log[] = [
   allseasonscoffee003,
   aungcoffee002,
   stbchristmasblend002,
+  coffeebeans001,
 ];
