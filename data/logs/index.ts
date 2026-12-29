@@ -134,6 +134,19 @@ import { aungcoffee002 } from "./experience/aungcoffee-002";
 import { stbchristmasblend002 } from "./experience/stb-christmas-blend-002";
 
 import { coffeebeans001 } from "./experience/coffee-beans-001";
+import { baisen022 } from "./work/baisen-022";
+
+import { baisen023 } from "./work/baisen-023";
+
+import { kenyakariainiinemame001 } from "./experience/kenya-kariaini-inemame-001";
+
+import { julianpeakinemame001 } from "./experience/julian-peak-inemame-001";
+
+import { reusablebag001 } from "./work/reusable-bag-001";
+
+import { baisen024 } from "./work/baisen-024";
+
+import { coffeezome004 } from "./work/coffeezome-004";
 
 import { Log } from "./types";
 
@@ -244,4 +257,11 @@ export const logs: Log[] = [
   aungcoffee002,
   stbchristmasblend002,
   coffeebeans001,
+  baisen022,
+  baisen023,
+  kenyakariainiinemame001,
+  julianpeakinemame001,
+  reusablebag001,
+  baisen024,
+  coffeezome004,
 ];
