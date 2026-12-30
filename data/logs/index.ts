@@ -148,6 +148,8 @@ import { baisen024 } from "./work/baisen-024";
 
 import { coffeezome004 } from "./work/coffeezome-004";
 
+import { baisen025 } from "./experience/baisen-025";
+
 import { Log } from "./types";
 
 export const logs: Log[] = [
@@ -264,4 +266,5 @@ export const logs: Log[] = [
   reusablebag001,
   baisen024,
   coffeezome004,
+  baisen025,
 ];
