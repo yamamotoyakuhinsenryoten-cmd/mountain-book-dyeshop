@@ -1,52 +1,32 @@
 import type { Log } from "../types";
 
 export const baisen024 = {
-  "next": [],
   "slug": "baisen-024",
   "type": "work",
-  "media": [
+  "createdAt": "2026-12-27",
+  "title": "ウガンダ #5｜中深煎り",
+  "category": "焙煎",
+  "related": [
     {
-      "type": "image",
-      "src": "/media/64f928bb-aa78-4a0f-bfaf-4df18a224a08.jpg",
-      "caption": ""
-    },
-    {
-      "type": "image",
-      "src": "/media/a1a47b10-820f-43e7-a18d-2c1398f35952.jpg",
-      "caption": ""
-    },
-    {
-      "type": "image",
-      "src": "/media/e8504367-51e6-48a1-942c-a27c6d115c3e.jpg",
-      "caption": ""
-    },
-    {
-      "type": "image",
-      "src": "/media/41c40c64-d642-4fc9-a0a5-ec4052a2133b.jpg",
-      "caption": ""
-    },
-    {
-      "type": "image",
-      "src": "/media/6ca12fee-76f2-4969-b0be-873a8e411363.jpg",
-      "caption": ""
-    },
-    {
-      "type": "image",
-      "src": "/media/2a645e57-9b7a-44d2-a683-feac5299a8e8.jpg",
-      "caption": ""
+      "kind": "external",
+      "title": "動画",
+      "url": "https://www.youtube.com/watch?v=M_wfBHJURhU"
     }
   ],
-  "title": "ウガンダ Bulambuli Washed（25/26年クロップ） #5｜手鍋焙煎｜中深煎り",
-  "result": "中深煎りとした。",
-  "source": {
-    "title": "生成元チャット",
-    "service": "Worktable",
-    "url": ""
-  },
+  "approach": "特に狙いを定めずに焙煎した。",
+  "result": "",
   "details": [
     {
       "label": "焙煎日",
       "value": "2026/12/23"
+    },
+    {
+      "label": "焙煎手法",
+      "value": ""
+    },
+    {
+      "label": "焙煎度",
+      "value": "中深煎り"
     },
     {
       "label": "焙煎前",
@@ -58,7 +38,7 @@ export const baisen024 = {
     },
     {
       "label": "減少率",
-      "value": ""
+      "value": "約14.5%"
     },
     {
       "label": "豆",
@@ -66,7 +46,7 @@ export const baisen024 = {
     },
     {
       "label": "産地",
-      "value": ""
+      "value": "ウガンダ"
     },
     {
       "label": "農園",
@@ -131,25 +111,45 @@ export const baisen024 = {
     {
       "label": "終了",
       "value": "10:58"
-    },
-    {
-      "label": "焙煎手法",
-      "value": "手鍋"
-    },
-    {
-      "label": "焙煎度",
-      "value": "中深煎り"
     }
   ],
-  "related": [
-    {
-      "url": "https://www.youtube.com/watch?v=M_wfBHJURhU",
-      "kind": "external",
-      "title": "youtube"
-    }
-  ],
-  "approach": "久しぶりだったので、とくに狙いを定めずに焙煎した",
-  "category": "焙煎",
   "insights": [],
-  "createdAt": "2026-12-27"
+  "next": [],
+  "source": {
+    "title": "生成元チャット",
+    "service": "Worktable",
+    "url": ""
+  },
+  "media": [
+    {
+      "type": "image",
+      "src": "/media/64f928bb-aa78-4a0f-bfaf-4df18a224a08.jpg",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "/media/a1a47b10-820f-43e7-a18d-2c1398f35952.jpg",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "/media/e8504367-51e6-48a1-942c-a27c6d115c3e.jpg",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "/media/41c40c64-d642-4fc9-a0a5-ec4052a2133b.jpg",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "/media/6ca12fee-76f2-4969-b0be-873a8e411363.jpg",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "/media/2a645e57-9b7a-44d2-a683-feac5299a8e8.jpg",
+      "caption": ""
+    }
+  ]
 } satisfies Log;
