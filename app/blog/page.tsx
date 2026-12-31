@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getBlogPosts } from "@/lib/blog";
 
-export const metadata: Metadata = { title: "Blog｜山本薬品染料店" };
+export const metadata: Metadata = { title: "Blog｜山本珈琲染料店" };
 
 export default function BlogPage() {
   return (

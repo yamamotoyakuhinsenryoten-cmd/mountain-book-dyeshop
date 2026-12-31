@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <main className="min-h-screen flex flex-col justify-center px-8 bg-white text-neutral-900">
       <div className="max-w-xl space-y-6">
-        <h1 className="text-3xl md:text-4xl">山本薬品染料店</h1>
+        <h1 className="text-3xl md:text-4xl">山本珈琲染料店</h1>
 
         <p className="text-sm text-neutral-600 leading-relaxed">
           いらっしゃいませ
