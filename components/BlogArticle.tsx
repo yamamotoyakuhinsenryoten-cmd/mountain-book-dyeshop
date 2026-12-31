@@ -25,19 +25,22 @@ export default function BlogArticle({ post }: Props) {
           p: ({ children }) => (
             <p className="mb-6 leading-loose whitespace-pre-line">{children}</p>
           ),
-          // ![説明](/logs/xxx/写真.jpg) と書くと、ログの写真を使える
-          img: ({ src, alt }) =>
+          // /blog-images/ は public の画像、それ以外はログの写真
+          img: ({ src, alt, title }) =>
             typeof src === "string" ? (
               <span className="block my-8">
                 <Image
-                  src={getMediaUrl(src)}
+                  src={src.startsWith("/blog-images/") ? src : getMediaUrl(src)}
                   alt={alt ?? ""}
                   width={800}
                   height={600}
+                  loading="eager"
                   className="h-auto w-auto max-w-full max-h-[600px]"
                 />
-                {alt && (
-                  <span className="block mt-2 text-sm text-gray-500">{alt}</span>
+                {title && (
+                  <span className="block mt-2 text-sm text-gray-500">
+                    {title}
+                  </span>
                 )}
               </span>
             ) : null,
