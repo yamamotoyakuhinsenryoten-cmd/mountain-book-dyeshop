@@ -19,7 +19,7 @@ async function findPost(params: Props["params"]) {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = await findPost(params);
-  return { title: `${post.title}｜山本薬品染料店` };
+  return { title: `${post.title}｜山本珈琲染料店` };
 }
 
 export default async function BlogPostPage({ params }: Props) {
