@@ -6,6 +6,8 @@ const BLOG_DIR = path.join(process.cwd(), "data", "blog");
 export type BlogPost = {
   slug: string;
   date: string;
+  created: string;
+  updated?: string;
   title: string;
   body: string;
 };
@@ -13,6 +15,7 @@ export type BlogPost = {
 /**
  * data/blog/ の「YYYY-MM-DD-名前.md」を新しい順に返す。
  * 日付はファイル名、題名は1行目の「# 題名」から取る。
+ * 題名のすぐ下の「作成: 日時」「更新: 日時」は、書いてあれば使う。
  */
 export function getBlogPosts(): BlogPost[] {
   return fs
@@ -30,11 +33,18 @@ export function getBlogPosts(): BlogPost[] {
         );
       }
 
+      const rest = source.slice(heading[0].length);
+      const times = rest.match(
+        /^(?:作成[:：] *(.+)\r?\n)?(?:更新[:：] *(.+)\r?\n)?/,
+      );
+
       return {
         slug,
         date,
+        created: times?.[1]?.trim() ?? date,
+        updated: times?.[2]?.trim(),
         title: heading[1].trim(),
-        body: source.slice(heading[0].length),
+        body: rest.slice(times?.[0].length ?? 0),
       };
     })
     .sort((a, b) => b.slug.localeCompare(a.slug));

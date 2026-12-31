@@ -10,7 +10,10 @@ export default function BlogArticle({ post }: Props) {
   return (
     <main className="w-full max-w-3xl mx-auto p-8">
       <h1 className="text-3xl font-bold mb-2">{post.title}</h1>
-      <p className="text-sm text-gray-500 mb-8">{post.date}</p>
+      <p className="text-xs text-gray-500 mb-8">
+        作成 {post.created}
+        {post.updated && `　更新 ${post.updated}`}
+      </p>
 
       <div className="back-link">
         <Link href="/blog">← Blog</Link>
@@ -48,6 +51,15 @@ export default function BlogArticle({ post }: Props) {
       >
         {post.body}
       </Markdown>
+
+      <div className="mt-12">
+        <Link
+          href="/logs"
+          className="inline-block border border-neutral-900 px-4 py-2 text-sm hover:bg-neutral-900 hover:text-white transition"
+        >
+          Logsを見る
+        </Link>
+      </div>
 
       <div className="back-link mt-12">
         <Link href="/blog">← Blog</Link>
