@@ -21,6 +21,12 @@ export default function Home() {
           Logs
         </a>
         <a
+          href="/blog"
+          className="inline-block border border-neutral-900 px-4 py-2 text-sm hover:bg-neutral-900 hover:text-white transition"
+        >
+          Blog
+        </a>
+        <a
           href="/backlogs"
           className="inline-block border border-neutral-900 px-4 py-2 text-sm hover:bg-neutral-900 hover:text-white transition"
         >
